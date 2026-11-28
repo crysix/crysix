@@ -1,0 +1,35 @@
+{
+  "login": "crysix",
+  "out": "assets",
+  "hero": {
+    "label": "CRYSIX  ·  MILKYCODE  ·  COLOGNE",
+    "title": "CHRIS HINZ",
+    "lines": ["Founder of milkycode and rankello.ai.", "Software architect who still writes code."],
+    "pill": "CEO & CODEMONKEY",
+    "alt": "Chris Hinz, founder of milkycode and rankello.ai, software architect who still writes code: a low-poly observatory under the Milky Way at night"
+  },
+  "dome": {"subtitle": "What I am building right now. Click to look through the telescope."},
+  "telescope": [
+    {"name": "rankello.ai", "lines": ["AI-powered generation", "of SEO content."], "hue": ["#1b2a5c", "#9db0ff"]},
+    {"name": "xurl.at", "lines": ["A fast and simple", "URL shortener."], "hue": ["#0f3442", "#7fd8ee"]},
+    {"name": "Dummyemail", "lines": ["Disposable email addresses", "for safe testing."], "hue": ["#1d3341", "#c4dbe7"]}
+  ],
+  "cards": [
+    {"key": "rankello", "name": "rankello.ai", "desc": ["AI-powered generation", "of SEO content."], "tags": "PRODUCT · SAAS · AI", "label": "rankello.ai", "product": true, "hue": ["#1b2a5c", "#9db0ff"]},
+    {"key": "xurl", "name": "xurl.at", "desc": ["Fast and simple", "URL shortener."], "tags": "PRODUCT · SAAS", "label": "xurl.at", "product": true, "hue": ["#0f3442", "#7fd8ee"]},
+    {"key": "dummyemail", "name": "Dummyemail", "desc": ["Disposable email addresses", "for safe testing."], "tags": "PRODUCT · SAAS", "label": "dummyemail.de", "product": true, "hue": ["#1d3341", "#c4dbe7"]},
+    {"key": "skills", "name": "skills", "desc": ["Skills I made for AI agents", "like Claude and Codex."], "tags": "OPEN SOURCE · PYTHON", "repo": "crysix/skills", "hue": ["#173a39", "#86dcc9"]},
+    {"key": "task-history", "name": "claude-task-history", "desc": ["A collapsible task history", "for Claude Code sessions."], "tags": "CLAUDE CODE MOD · TS", "repo": "crysix/claude-task-history", "hue": ["#152b4c", "#86b8ff"]},
+    {"key": "ranko", "name": "ranko", "desc": ["Session figures above the prompt,", "with Ranko reacting."], "tags": "CLAUDE CODE · TS", "repo": "milkycode/ranko", "hue": ["#2a1f40", "#c8b1ff"]}
+  ],
+  "more": {"subtitle": "A Bricks child theme, a WordPress and two Joomla plugins. Click to open."},
+  "commits": true,
+  "buttons": [
+    {"key": "milkycode", "label": "milkycode.com", "primary": true},
+    {"key": "linkedin", "label": "LinkedIn", "alt": "Chris Hinz on LinkedIn"},
+    {"key": "x", "label": "X", "alt": "Chris Hinz on X"},
+    {"key": "rankello", "label": "rankello.ai"}
+  ],
+  "theo": true,
+  "footer": {"line": "milkycode GmbH · your agency for software, apps, websites and AI in Cologne"}
+}
